@@ -1,9 +1,9 @@
 === 自动注册账号记录 ===
-开始时间: 2026-11-29 06:00:53
+开始时间: 2026-11-30 06:41:41
 统一密码: Sikeming001@
 格式: 时间 | 网址 | 邮箱 | 密码 | 状态
 ==================================================
-时间: 2026-11-29 06:00:53 | 网址: https://xixicats.pw/getnodelist | 邮箱:  | 密码:  | 状态: 跳过-非JSON响应: Expecting value: line 1 column 1 (char 0)
-时间: 2026-11-29 06:00:54 | 网址: https://www.heduian.asia/getnodelist | 邮箱:  | 密码:  | 状态: 跳过-非JSON响应: Expecting value: line 1 column 1 (char 0)
-时间: 2026-11-29 06:00:55 | 网址: https://mgnet.vip/getnodelist | 邮箱: 29xw8k1v9v4q813@gmail.com | 密码: Sikeming001@ | 状态: 成功-注册+登录+获取节点
-时间: 2026-11-29 06:00:56 | 网址: https://xixi.ph/getnodelist | 邮箱:  | 密码:  | 状态: 跳过-非JSON响应: Expecting value: line 1 column 1 (char 0)
+时间: 2026-11-30 06:41:41 | 网址: https://xixicats.pw/getnodelist | 邮箱:  | 密码:  | 状态: 跳过-非JSON响应: Expecting value: line 1 column 1 (char 0)
+时间: 2026-11-30 06:41:42 | 网址: https://www.heduian.asia/getnodelist | 邮箱:  | 密码:  | 状态: 跳过-非JSON响应: Expecting value: line 1 column 1 (char 0)
+时间: 2026-11-30 06:41:43 | 网址: https://mgnet.vip/getnodelist | 邮箱: xr6nz2w3247@gmail.com | 密码: Sikeming001@ | 状态: 成功-注册+登录+获取节点
+时间: 2026-11-30 06:41:44 | 网址: https://xixi.ph/getnodelist | 邮箱:  | 密码:  | 状态: 跳过-非JSON响应: Expecting value: line 1 column 1 (char 0)
